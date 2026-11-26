@@ -6,7 +6,7 @@ R = sys.argv[1] if len(sys.argv) > 1 else 'results'
 def rows(name):
     with open(f'{R}/{name}') as fh:
         return list(csv.DictReader(fh))
-pct = lambda s: f'{100*float(s):.0f}'
+pct = lambda s: f'{100*float(s):.0f}'          # success rate -> percent
 
 print('Table 8.1  robot, DOF, max reach (m), task coverage (%)')
 for r in rows('01_embodiments.csv'):
@@ -20,12 +20,13 @@ print('Table 8.3  task-space transfer: success %, mean steps, median err (cm)')
 for r in rows('03_task_space_transfer.csv'):
     print(f"  {r['robot']:<13}{pct(r['success_rate']):>5}{float(r['mean_steps']):>8.1f}{float(r['median_error_cm']):>8.2f}")
 
-print('Table 8.4  learn on KUKA, deploy everywhere: success % (expert, BC-agnostic, BC-proprio)')
+print('Table 8.4  learn on KUKA, deploy everywhere')
 t4 = defaultdict(dict)
 for r in rows('04_learn_once_deploy_many_kuka_iiwa.csv'):
     t4[r['robot']][r['policy']] = pct(r['success_rate'])
 for robot, d in t4.items():
-    print(f"  {robot:<13}{d['expert']:>5}{d['BC-agnostic']:>5}{d['BC-proprio']:>5}")
+    print(f"  {robot:<13}" + ''.join(f'{d[p]:>5}' for p in
+          ('expert', 'BC-agnostic', 'BC-proprio')))
 
 print('Table 8.5  leave-one-out: success % on unseen robot')
 t5 = defaultdict(dict)
