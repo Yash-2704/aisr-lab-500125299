@@ -1,0 +1,31 @@
+quantity,value
+OS,Linux-6.18.55+-x86_64-with-glibc2.39
+CPU,Intel(R) Xeon(R) CPU @ 2.20GHz
+grid (rows x columns),5 x 7
+walls,"[(1, 2), (1, 4), (2, 2), (2, 4), (3, 2)]"
+start / goal / pit,"(4, 0) / (0, 6) / (2, 6)"
+rewards: goal / pit / each step,+10 / -10 / -0.1
+alpha / gamma / episodes / step cap,0.5 / 0.95 / 600 / 120
+"eps = 0.05: mean return, last 100 episodes",8.86
+eps = 0.05: greedy return from start / reached terminal,9.1 / True
+"eps = 0.2: mean return, last 100 episodes",8.86
+eps = 0.2: greedy return from start / reached terminal,9.1 / True
+"eps = 0.5: mean return, last 100 episodes",7.44
+eps = 0.5: greedy return from start / reached terminal,9.1 / True
+policy grid,→  →  →  →  →  →  G | →  ↑  #  ↑  #  ↑  ↑ | ↑  ↑  #  ↑  #  ↑  P | ↑  ↑  #  ↑  →  ↑  ← | S↑ →  →  ↑  →  ↑  ←
+greedy path from start (cells),11
+greedy path ends at,"(0, 6)"
+optimal action in cells on the greedy path,10 of 10
+optimal action in all non-terminal cells,28 of 28
+policy judged optimal from the start cell,True
+eps = 0.05: last-100 mean over 10 seeds (mean +/- SD),9.01 +/- 0.08
+eps = 0.05: mean greedy return over 10 seeds,9.1
+eps = 0.2: last-100 mean over 10 seeds (mean +/- SD),8.81 +/- 0.06
+eps = 0.2: mean greedy return over 10 seeds,9.1
+eps = 0.5: last-100 mean over 10 seeds (mean +/- SD),7.54 +/- 0.38
+eps = 0.5: mean greedy return over 10 seeds,9.1
+
+epsilon,last100_mean_10seeds,last100_sd_10seeds,greedy_return_mean_10seeds
+0.05,9.006,0.08,9.1
+0.2,8.81,0.064,9.1
+0.5,7.539,0.375,9.1

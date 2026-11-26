@@ -1,0 +1,4 @@
+Webots: not found
+Python: 3.12.8 (tags/v3.12.8:2dc476b, Dec  3 2024, 19:30:04) [MSC v.1942 64 bit (AMD64)]
+OS: Windows-11-10.0.26300-SP0
+CPU: Intel64 Family 6 Model 154 Stepping 4, GenuineIntel

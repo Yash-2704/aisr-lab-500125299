@@ -1,0 +1,46 @@
+quantity,value
+OS,Linux-6.18.55+-x86_64-with-glibc2.39
+CPU,Intel(R) Xeon(R) CPU @ 2.20GHz
+network shape (inputs - hidden - outputs),2 - 4 - 1
+activation / loss,sigmoid in hidden and output layers / mean squared error
+initialisation,"weights ~ Normal(0, 1), biases 0, seed 1"
+epochs (full-batch gradient descent),20000
+initial loss,0.2749
+lr = 0.05: final MSE,2.31e-03
+lr = 0.05: converged (MSE < 1e-3 and all predictions on correct side),False
+lr = 0.05: first epoch with MSE < 1e-3,
+lr = 0.05: four predicted outputs,"[0.039, 0.953, 0.954, 0.058]"
+lr = 0.5: final MSE,1.11e-04
+lr = 0.5: converged (MSE < 1e-3 and all predictions on correct side),True
+lr = 0.5: first epoch with MSE < 1e-3,3374
+lr = 0.5: four predicted outputs,"[0.008, 0.989, 0.991, 0.013]"
+lr = 2.0: final MSE,2.46e-05
+lr = 2.0: converged (MSE < 1e-3 and all predictions on correct side),True
+lr = 2.0: first epoch with MSE < 1e-3,844
+lr = 2.0: four predicted outputs,"[0.004, 0.995, 0.996, 0.006]"
+lr = 10.0: final MSE,5.81e-06
+lr = 10.0: converged (MSE < 1e-3 and all predictions on correct side),True
+lr = 10.0: first epoch with MSE < 1e-3,193
+lr = 10.0: four predicted outputs,"[0.002, 0.998, 0.998, 0.003]"
+best run (lowest final MSE among converged runs): learning rate,10.0
+"best run: input (0, 0), target 0",0.002
+"best run: input (0, 1), target 1",0.998
+"best run: input (1, 0), target 1",0.998
+"best run: input (1, 1), target 0",0.003
+single unit: final MSE after 20000 epochs,0.25
+single unit: predictions,"[0.5, 0.5, 0.5, 0.5]"
+single unit: accuracy (best a line can do on XOR is 75%),50%
+zero initialisation: final MSE,0.25
+zero initialisation: hidden units identical (all columns of W1 equal),True
+zero initialisation: predictions,"[0.5, 0.5, 0.5, 0.5]"
+lr = 0.05: converged runs over 10 seeds,0 of 10 (median final MSE 2.00e-03)
+lr = 0.5: converged runs over 10 seeds,10 of 10 (median final MSE 1.12e-04)
+lr = 2.0: converged runs over 10 seeds,10 of 10 (median final MSE 2.47e-05)
+lr = 10.0: converged runs over 10 seeds,10 of 10 (median final MSE 5.70e-06)
+time for the 40 trainings (s),55.0
+
+learning_rate,converged_seeds,seeds,median_final_mse
+0.05,0,10,2.000e-03
+0.5,10,10,1.118e-04
+2.0,10,10,2.468e-05
+10.0,10,10,5.695e-06

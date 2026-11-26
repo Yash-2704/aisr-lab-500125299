@@ -1,0 +1,21 @@
+quantity,value
+OS,Linux-6.18.55+-x86_64-with-glibc2.39
+CPU,Intel(R) Xeon(R) CPU @ 2.20GHz
+maze size (rows x columns),23 x 35
+open cells,381
+seed / extra loops,0 / 8
+start / goal,"(1, 1) / (21, 33)"
+BFS cells expanded,193
+BFS path length (cells),81
+BFS path valid,True
+BFS max frontier size,6
+DFS cells expanded,111
+DFS path length (cells),97
+DFS path valid,True
+DFS max frontier size,12
+goals tried (every open cell),380
+mean cells expanded: BFS / DFS,191.5 / 191.5
+mean path length: BFS / DFS,79.6 / 109.9
+goals where DFS expanded fewer cells than BFS,274
+goals where DFS path is longer than BFS path,331
+goals where DFS path is shorter than BFS path (must be 0),0

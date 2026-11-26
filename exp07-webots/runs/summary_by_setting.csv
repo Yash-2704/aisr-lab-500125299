@@ -1,0 +1,12 @@
+group,n_runs,mean_path_m_mean,mean_path_m_sd,mean_speed_ms_mean,mean_speed_ms_sd,mean_stuck_pct_mean,mean_stuck_pct_sd,worst_stuck_pct_mean,worst_stuck_pct_sd,coverage_pct_mean,coverage_pct_sd
+swarm_default,3,6.153,0.0,0.051,0.0,7.112,0.0,29.947,0.0,80.469,0.0
+swarm_cruise-0.2,3,2.729,0.0,0.023,0.0,0.053,0.0,0.267,0.0,56.25,0.0
+swarm_cruise-0.4,3,5.226,0.0,0.044,0.0,0.963,0.0,1.604,0.0,76.953,0.0
+swarm_cruise-0.6,3,7.648,0.0,0.064,0.0,1.818,0.0,3.209,0.0,80.859,0.0
+swarm_cruise-0.8,3,9.556,0.0,0.08,0.0,3.262,0.0,4.011,0.0,83.594,0.0
+swarm_cruise-1.0,3,11.498,0.0,0.096,0.0,4.813,0.0,6.15,0.0,85.938,0.0
+pioneer_default,1,83.591,,0.466,,0.0,,0.0,,22.656,
+pioneer_bubble-0.15,1,13.393,,0.075,,78.075,,78.075,,12.109,
+pioneer_bubble-0.9,1,81.646,,0.455,,0.0,,0.0,,23.438,
+swarm_slippery,3,6.471,0.0,0.054,0.0,2.086,0.0,3.476,0.0,78.906,0.0
+pioneer_slippery,1,84.922,,0.473,,0.0,,0.0,,23.438,

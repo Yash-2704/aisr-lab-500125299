@@ -1,0 +1,34 @@
+quantity,value
+OS,Linux-6.18.55+-x86_64-with-glibc2.39
+CPU,Intel(R) Xeon(R) CPU @ 2.20GHz
+number of local maxima (including the global one),7
+"global maximum at x, f(x)","7.646, 1.550"
+other local maxima (x),"[0.52, 1.47, 2.75, 5.28, 8.85, 9.95]"
+starts that reach the global maximum (of 600 grid starts),26.2%
+starts ending at the peak x = 0.52,9.8%
+starts ending at the peak x = 1.47,10.7%
+starts ending at the peak x = 2.75,24.2%
+starts ending at the peak x = 5.28,14.7%
+starts ending at the peak x = 7.65,26.2%
+starts ending at the peak x = 8.85,10.2%
+starts ending at the peak x = 9.95,4.3%
+time for 20 climbs (s),0.03
+"plain hill climbing, 200 starts: successes",25
+"plain hill climbing, 200 starts: success rate",12.5% (+/- 2.3 standard error)
+"plain hill climbing, 1000 starts: successes",164
+"plain hill climbing, 1000 starts: success rate p",16.4% (+/- 1.2 standard error)
+p used for the prediction,0.164
+k = 1: measured / predicted (200 trials),14.5% / 16.4%
+k = 2: measured / predicted (200 trials),25.5% / 30.1%
+k = 5: measured / predicted (200 trials),56.0% / 59.2%
+k = 10: measured / predicted (200 trials),78.0% / 83.3%
+k = 20: measured / predicted (200 trials),97.5% / 97.2%
+"restarts needed for 99% success, from measured p",26
+assumption behind that calculation,restarts are independent and every run has the same success probability p
+
+restarts_k,successes,trials,measured_rate,std_error,predicted_rate
+1,29,200,0.145,0.0249,0.164
+2,51,200,0.255,0.0308,0.3011
+5,112,200,0.56,0.0351,0.5917
+10,156,200,0.78,0.0293,0.8333
+20,195,200,0.975,0.011,0.9722
