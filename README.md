@@ -11,6 +11,10 @@ CSAI4014 Algorithms for Intelligent Systems and Robotics, B.Tech CSE (AI & ML), 
 | Partner(s) | None (all experiments performed individually) |
 | Course teacher | Dr. Resham Raj Shivwanshi |
 
+## Laboratory report
+
+[`report/AISR_LabReport_500125299_YashAggarwal_B.pdf`](report/AISR_LabReport_500125299_YashAggarwal_B.pdf) — the full report for Experiments 1 to 8.
+
 ## Layout
 
 | Folder | Experiment | Contents |
